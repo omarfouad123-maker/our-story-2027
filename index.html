@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story - 2027</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HOME PAGE -->
+    <section class="page welcome active" id="home">
+        <div class="heart">❤️</div>
+        <h1>2027 With You</h1>
+        <h2>To My Beautiful Sara</h2>
+        <p>A new year, another chapter of our story.</p>
+        <button onclick="startJourney()">Start Our Journey</button>
+    </section>
+
+    <!-- STORY PAGE -->
+    <section class="page story" id="story">
+        <h1>Before We Begin...</h1>
+        <div class="message" id="message"></div>
+        <button id="continueButton" onclick="nextPage()" disabled>
+            Continue ❤️
+        </button>
+    </section>
+
+    <!-- MEMORIES PAGE -->
+    <section class="page memories" id="memories">
+
+        <h1>Two Pictures, A Million Memories ❤️</h1>
+
+        <div class="photos">
+
+            <div class="photo-card">
+                <img src="images/childhood.jpg" alt="Our Childhood">
+                <h2>Childhood Dreams</h2>
+                <p>If I could go back in time, I'd still wish to meet you.</p>
+            </div>
+
+            <div class="photo-card">
+                <img src="images/our-moment.jpg" alt="Our Moment">
+                <h2>Our Real Moment</h2>
+                <p>One of my favorite moments, because I got to spend it with you.</p>
+            </div>
+
+        </div>
+
+        <h2 class="ending">
+            From imaginary childhood memories to real moments together...
+            <br>
+            I hope our story never ends. ❤️
+        </h2>
+
+       <button onclick="goToDates()">
+    Discover Our Special Dates ❤️
+</button>
+
+    </section>
+
+<!-- OUR SPECIAL DATES PAGE -->
+
+<section class="page dates-page" id="dates">
+
+    <h1>Our Special Dates ❤️</h1>
+
+    <p class="dates-intro">
+        Every date has a story, and every story has you.
+    </p>
+
+   
+
+    <!-- TIMELINE -->
+
+    <div class="timeline">
+
+        <div class="date-card">
+            <button onclick="showDateMessage(0)">
+                24 March 2026 ❤️
+            </button>
+            <h2>Our Beginning</h2>
+        </div>
+
+        <div class="date-card">
+            <button onclick="showDateMessage(1)">
+                8 July 2026 🌹
+            </button>
+            <h2>Our First Date</h2>
+        </div>
+
+        <div class="date-card">
+            <button onclick="showDateMessage(2)">
+                24 March 2027 💍
+            </button>
+            <h2>Our First Anniversary</h2>
+        </div>
+
+    </div>
+
+    <!-- DATE MESSAGE -->
+
+    <div class="date-message" id="dateMessage">
+        <p>Choose a date to discover its story ❤️</p>
+    </div>
+
+    <button onclick="goToLetter()">
+        Continue To My Letter ❤️
+    </button>
+
+</section>
+
+    <!-- LOVE LETTER PAGE -->
+    <section class="page letter-page" id="letter">
+
+        <h1>A Little Letter For You ❤️</h1>
+
+        <p class="letter-intro">
+            I wrote something for you...
+        </p>
+
+        <div class="envelope-stage">
+
+            <div class="envelope" id="envelope" onclick="openLetter()">
+
+                <div class="envelope-back"></div>
+
+                <div class="envelope-paper"></div>
+
+                <div class="envelope-front"></div>
+
+                <div class="envelope-flap"></div>
+
+                <div class="envelope-heart">❤️</div>
+
+                <span class="envelope-text">For My Sara</span>
+
+            </div>
+
+            <p class="click-hint" id="clickHint">
+                Tap the envelope to open ❤️
+            </p>
+
+        </div>
+
+
+        <!-- THE LETTER -->
+
+        <div class="letter-paper" id="letterPaper">
+
+            <div class="letter-content" dir="rtl">
+
+                <h2>حبيبتي سارة ❤️</h2>
+
+                <p>
+                    سنة جديدة سوا، سنة جديدة ممكن نفتكر فيها ذكرياتنا سوا،
+                    حلوها بمرها. حبينا بعض، اتخانقنا، خرجنا، هزرنا،
+                    كنا صحاب وبعدين بقينا حبايب، ولحد دلوقتي مكملين،
+                    وإن شاء الله لآخر العمر.
+                </p>
+
+                <p>
+                    أنا بحبك أوي يا سارة، ونفسي أكمل عمري الجاي كله معاكي.
+                    نبني بيتنا وأسرتنا وحياتنا بالشكل اللي عاجبنا إحنا الاتنين،
+                    مش بالشكل اللي يعجب الناس. نتفسح ونخرج ونطيع ربنا ونفرح،
+                    ونجيب يونس وتيا، ويبقوا كويسين، ونربيهم ونعلمهم.
+                </p>
+
+                <p>
+                    أنا بجد بحاول أوصلك قد إيه أنا بحبك، بس أنا مش قادر،
+                    ومهما عملت مش هقدر أبين كل الحب اللي بحبه ليكي.
+                </p>
+
+                <p>
+                    إنتي حبيبتي، وصحبتي، وأختي اللي مش موجودة،
+                    وبنتي قبل بنتي. بعشقك، وبتمنى عمري الجاي كله يكون معاكي،
+                    في الحلال وقدام الناس.
+                </p>
+
+                <p>
+                    بتمنالك كلية حلوة ومكانة كويسة وسط الناس،
+                    ونبقى أنا وإنتي مع بعض For Ever.
+                </p>
+
+                <p>
+                    بحبك يا سرسورة قلبي ❤️
+                </p>
+
+                <p>
+                    بتمنالك كل حاجة حلوة، ولو في يوم زعلنا من بعض،
+                    فده شيء طبيعي، بس هنرجع ونتصالح ونبقى أحسن من الأول؛
+                    عشان إحنا الاتنين بنحب بعض، ودي حاجة مش سهل نلاقيها
+                    في وقتنا الحالي.
+                </p>
+
+                <p>
+                    وأخيرًا، بتمنالك مجموع عالي يا حياتي،
+                    وتحققي كل اللي نفسك فيه.
+                </p>
+
+                <h3 class="letter-ending">
+                    سنة جديدة وإحنا سوا،
+                    وإن شاء الله كل السنين الجاية كمان. ❤️
+                </h3>
+
+                <div class="signature">
+                    Forever & Always ❤️
+                </div>
+<button class="new-year-button" onclick="goToNewYear()">
+    One Last Surprise ❤️
+</button>
+            </div>
+
+        </div>
+
+    </section>
+<!-- HAPPY NEW YEAR PAGE -->
+
+<section class="page new-year-page" id="newYear">
+
+    <div class="celebration" id="celebration"></div>
+
+    <div class="new-year-content">
+
+        <div class="firework">🎆</div>
+
+        <h1>Happy New Year</h1>
+
+        <h2>2027 ❤️</h2>
+
+        <p>to my FAV girl</p>
+
+        <h3>Love U Sarsorty ❤️</h3>
+
+        <div class="new-year-heart">💖</div>
+
+    </div>
+
+</section>
+<!-- BACKGROUND MUSIC -->
+
+<audio id="ourSong" loop>
+    <source src="music/those-eyes.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicButton" class="music-control" onclick="toggleMusic()">
+    ▶ Play Our Song ❤️
+</button>
+    <script src="script.js"></script>
+
+</body>
+</html>
