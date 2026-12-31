@@ -160,18 +160,21 @@ function toggleMusic() {
 
     if (ourSong.paused) {
 
+        ourSong.load();
+
         ourSong.play()
             .then(() => {
-                musicButton.textContent = "❚❚ Pause Our Song";
+                musicButton.textContent = "❚❚ Pause Our Song ❤️";
             })
             .catch(error => {
                 console.log("Music playback failed:", error);
+                musicButton.textContent = "Tap Again To Play ❤️";
             });
 
     } else {
 
         ourSong.pause();
-        musicButton.textContent = "▶ Play Our Song";
+        musicButton.textContent = "▶ Play Our Song ❤️";
 
     }
 }
